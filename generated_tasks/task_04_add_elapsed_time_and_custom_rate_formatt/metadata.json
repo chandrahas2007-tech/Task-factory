@@ -1,0 +1,11 @@
+{
+  "task_id": "task_04",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add elapsed time and custom rate formatters to ProgressBar",
+  "target_subsystem": "_termui_impl",
+  "variation_dimension": "Terminal progress bar UI rendering and metric formatting extensions",
+  "affected_files": [
+    "src/click/_termui_impl.py"
+  ]
+}

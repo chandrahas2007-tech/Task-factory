@@ -1,0 +1,12 @@
+{
+  "task_id": "task_01",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add case-insensitive matching option to Choice parameter type",
+  "target_subsystem": "types",
+  "variation_dimension": "Parameter type validation behavior modification via constructor option",
+  "affected_files": [
+    "src/click/types.py",
+    "tests/test_types.py"
+  ]
+}

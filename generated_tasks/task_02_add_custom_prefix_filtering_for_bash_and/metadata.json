@@ -1,0 +1,11 @@
+{
+  "task_id": "task_02",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add custom prefix filtering for Bash and Zsh shell completion items",
+  "target_subsystem": "shell_completion",
+  "variation_dimension": "Shell completion suggestion filtering and matching algorithms",
+  "affected_files": [
+    "src/click/shell_completion.py"
+  ]
+}

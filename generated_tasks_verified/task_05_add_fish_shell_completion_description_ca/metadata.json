@@ -1,0 +1,12 @@
+{
+  "task_id": "task_05",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add Fish shell completion description caching and optimization hook",
+  "target_subsystem": "shell_completion",
+  "variation_dimension": "Shell completion script generation and performance optimization for specific shells",
+  "affected_files": [
+    "src/click/shell_completion.py",
+    "tests/test_shell_completion.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "task_id": "task_03",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Support custom help section ordering in HelpFormatter",
+  "target_subsystem": "formatting",
+  "variation_dimension": "Help output layout customization and section sorting sequence",
+  "affected_files": [
+    "src/click/formatting.py",
+    "tests/test_formatting.py"
+  ]
+}

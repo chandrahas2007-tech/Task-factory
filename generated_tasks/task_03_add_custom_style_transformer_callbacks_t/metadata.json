@@ -1,0 +1,11 @@
+{
+  "task_id": "task_03",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add custom style transformer callbacks to HelpFormatter headings",
+  "target_subsystem": "formatting",
+  "variation_dimension": "Terminal text formatting and custom style callback hooks",
+  "affected_files": [
+    "src/click/formatting.py"
+  ]
+}

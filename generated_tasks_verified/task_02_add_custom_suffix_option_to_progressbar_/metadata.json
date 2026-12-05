@@ -1,0 +1,13 @@
+{
+  "task_id": "task_02",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add custom suffix option to ProgressBar for elapsed time display",
+  "target_subsystem": "termui",
+  "variation_dimension": "Terminal UI rendering enhancement with customizable formatting tags",
+  "affected_files": [
+    "src/click/_termui_impl.py",
+    "src/click/termui.py",
+    "tests/test_termui.py"
+  ]
+}

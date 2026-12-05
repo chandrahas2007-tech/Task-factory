@@ -1,0 +1,11 @@
+{
+  "task_id": "task_05",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add environment variable precedence configuration to Context",
+  "target_subsystem": "core",
+  "variation_dimension": "Context configuration options and parameter source resolution precedence",
+  "affected_files": [
+    "src/click/core.py"
+  ]
+}

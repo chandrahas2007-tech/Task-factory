@@ -1,0 +1,12 @@
+{
+  "task_id": "task_04",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add environment variable prefix support for CommandCollection",
+  "target_subsystem": "core",
+  "variation_dimension": "Multi-command aggregation and environment variable resolution scoping",
+  "affected_files": [
+    "src/click/core.py",
+    "tests/test_core.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "task_01",
+  "repository": "click",
+  "base_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "title": "Add custom multi-value separator support to ParamType",
+  "target_subsystem": "types",
+  "variation_dimension": "Type conversion and custom delimiter parsing for parameters",
+  "affected_files": [
+    "src/click/types.py"
+  ]
+}
